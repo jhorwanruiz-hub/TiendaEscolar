@@ -15,7 +15,7 @@ Programa desarrollado en C# para administrar los productos de una tienda escolar
 
 ## Clase principal
 
-La clase `Producto` contiene los atributos privados:
+La clase Producto contiene los atributos privados:
 
 - Código
 - Nombre
