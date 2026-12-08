@@ -139,7 +139,6 @@ class Program
                     break;
             }
 
-            // ESTA PARTE VA FUERA DEL SWITCH
             if (opcion != 0)
             {
                 Console.WriteLine("\nPresione cualquier tecla para continuar...");
